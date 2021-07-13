@@ -6,5 +6,5 @@
 
 Ниже приведен скриншот работы программы.
 
-
+![](https://github.com/AlexanderKramarenko/CloudFileServer_v1/blob/main/ScreenShot.JPG)
 
